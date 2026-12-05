@@ -1,18 +1,19 @@
 
 
+
 def registrar_gasto():
     print("\n===== REGISTRAR GASTO =====")
 
     descripcion = input("Ingrese la descripción del gasto: ").strip()
 
-    while descripcion == "":
-        print("La descripción no puede estar vacía.")
+    while descripcion == "" or ";" in descripcion:
+        print("La descripción no puede estar vacía ni contener punto y coma.")
         descripcion = input("Ingrese la descripción del gasto: ").strip()
 
     categoria = input("Ingrese la categoría del gasto: ").strip()
 
-    while categoria == "":
-        print("La categoría no puede estar vacía.")
+    while categoria == "" or ";" in categoria:
+        print("La categoría no puede estar vacía ni contener punto y coma.")
         categoria = input("Ingrese la categoría del gasto: ").strip()
 
     while True:
