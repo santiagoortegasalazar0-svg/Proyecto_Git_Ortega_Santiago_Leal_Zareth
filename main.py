@@ -1,4 +1,4 @@
-
+import math
 
 
 def registrar_gasto():
@@ -20,10 +20,10 @@ def registrar_gasto():
         try:
             valor = float(input("Ingrese el valor del gasto: "))
 
-            if valor > 0:
-                break
+            if valor > 0 and math.isfinite(valor):
+              break
             else:
-                print("El valor debe ser mayor que cero.")
+                 print("El valor debe ser mayor que cero y debe ser válido.")
 
         except ValueError:
             print("Debe ingresar un valor numérico válido.")
