@@ -45,10 +45,14 @@ def leer_gastos():
     return gastos
 
 def listar_gastos():
-    gastos = leer_gastos()
     print("\n===== LISTA DE GASTOS =====")
-    print("Esta funcionalidad estará disponible próximamente.")
+    gastos = leer_gastos()
+    if not gastos:
+        print("No hay gastos registrados.")
+        return
 
+    for descripcion, categoria, valor in gastos:
+        print(f"{descripcion} | {categoria} | ${valor:.2f}")
 
 def mostrar_total():
     print("\n===== TOTAL GASTADO =====")
