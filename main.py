@@ -33,8 +33,19 @@ def registrar_gasto():
 
     print("\n¡Gasto registrado correctamente!")
 
+def leer_gastos():
+    gastos = []
+    try:
+        with open("gastos.txt", "r", encoding="utf-8") as archivo:
+            for linea in archivo:
+                descripcion, categoria, valor = linea.strip().split(";")
+                gastos.append((descripcion, categoria, float(valor)))
+    except FileNotFoundError:
+        return []
+    return gastos
 
 def listar_gastos():
+    gastos = leer_gastos()
     print("\n===== LISTA DE GASTOS =====")
     print("Esta funcionalidad estará disponible próximamente.")
 
