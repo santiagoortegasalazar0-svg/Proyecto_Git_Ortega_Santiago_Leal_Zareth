@@ -56,7 +56,10 @@ def listar_gastos():
 
 def mostrar_total():
     print("\n===== TOTAL GASTADO =====")
-    print("Esta funcionalidad estará disponible próximamente.")
+    total = 0
+    for descripcion, categoria, valor in leer_gastos():
+        total += valor
+    print(f"Total gastado: ${total:.2f}")
 
 
 def menu_principal():
