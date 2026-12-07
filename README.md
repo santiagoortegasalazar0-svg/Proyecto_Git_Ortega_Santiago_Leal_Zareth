@@ -1,8 +1,7 @@
 
 # MiBolsillo
 
-MiBolsillo es un programa en Python para registrar gastos, consultarlos y calcular cuánto se ha gastado.
-
+MiBolsillo es una aplicación en Python para registrar y consultar gastos personales y calcular el total gastado.
 ## Funcionalidades
 
 - Registrar gastos.
