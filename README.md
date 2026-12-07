@@ -48,3 +48,17 @@ python main.py
 | Registrar Pan por 2500 y consultar el total | Total gastado: $6000.00. |
 
 Los gastos de prueba de `gastos.txt` se quedan en la copia local y no se suben a GitHub.
+## Evidencias de Git
+
+- [Clonación de prueba en una carpeta aparte](evidencias/Clone.jpg)
+- [Creación de la rama `feature/listar-total`](evidencias/Creaci%C3%B3n-rama.jpg)
+- [Publicación de la rama `main`](evidencias/Push-main.jpg)
+- [Capturas de pull, conflicto, resolución, merge y revert](evidencias/)
+
+### Conflicto y merge
+
+Los dos cambiamos la misma frase del README. No elegimos solo Current ni solo Incoming porque cada versión aportaba algo distinto, y aceptar ambas tal cual habría repetido la introducción. Las combinamos en una sola frase que explica que MiBolsillo sirve para registrar y consultar gastos personales y calcular el total. Guardamos la resolución en el commit `957b22c` y la integramos en `main`.
+
+### Revert
+
+Santiago actualizó su copia con `git pull` y usó `git revert a6a34b2` para quitar un mensaje temporal de prueba. Eso creó el commit `1d705b7` sin borrar el historial.
