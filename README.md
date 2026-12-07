@@ -1,7 +1,7 @@
 
 # MiBolsillo
 
-MiBolsillo es un programa desarrollado en Python que permite llevar un registro sencillo de los gastos personales.
+MiBolsillo es una aplicación desarrollada en Python para administrar los gastos personales de manera sencilla.
 
 ## Funcionalidades
 
