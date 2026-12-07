@@ -35,3 +35,17 @@ python main.py
 - Python
 - Git
 - GitHub
+## Consultar los gastos
+
+- **Opción 2: Listar gastos.** Muestra la descripción, la categoría y el valor de cada gasto. Si no hay registros, muestra un aviso.
+- **Opción 3: Mostrar total.** Suma los valores de todos los gastos guardados.
+
+### Pruebas de consulta
+
+| Prueba | Resultado |
+| --- | --- |
+| Listar sin gastos | No hay gastos registrados. |
+| Registrar Café, categoría Comida, por 3500 y listar | Café aparece en la lista por $3500.00. |
+| Registrar Pan por 2500 y consultar el total | Total gastado: $6000.00. |
+
+Los gastos de prueba de `gastos.txt` se quedan en la copia local y no se suben a GitHub.
